@@ -1,0 +1,532 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/all.min.css">
+
+</head>
+<body>
+ 
+
+<!-- 🔔 Announcement Bar -->
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-transparent ">
+  <div class="container">
+    <!-- Logo -->
+    <a class="navbar-brand" href="#">
+      <img src="image/Logo-removebg-preview.png" alt="Logo">
+    </a>
+
+    <!-- Toggle button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+            data-bs-target="#navbarSupportedContent" 
+            aria-controls="navbarSupportedContent" aria-expanded="false" 
+            aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">الصفحة الرئيسية</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">من نحن</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" 
+             data-bs-toggle="dropdown" aria-expanded="false">
+            الأقسام
+          </a>
+          <ul class="dropdown-menu text-end">
+            <li><a class="dropdown-item" href="#">الزيوت</a></li>
+            <li><a class="dropdown-item" href="#">الأرز والحبوب</a></li>
+            <li><a class="dropdown-item" href="#">المعلبات</a></li>
+            <li><a class="dropdown-item" href="#">منتجات بحرية</a></li>
+            <li><a class="dropdown-item" href="#">الصلصات والمخللات</a></li>
+            <li><a class="dropdown-item" href="#">العصائر والمشروبات</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">تواصل معنا</a>
+        </li>
+      </ul>
+
+      <!-- Search + Icons -->
+      <div class="d-flex align-items-center gap-3">
+        <!-- search box -->
+        <div class="search-box">
+          <input type="text" class="form-control" placeholder="ابحث هنا...">
+          <i class="fas fa-search"></i>
+        </div>
+        <!-- icons -->
+        <div class="icon-links d-flex gap-3">
+          <a href="#"><i class="fas fa-shopping-cart"></i></a>
+          <a href="#"><i class="fas fa-user"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Slider -->
+<div id="carouselExampleDark" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1"></button>
+   
+  </div>
+
+  <div class="carousel-inner">
+    <!-- Slide 1 -->
+    <div class="carousel-item active slide1">
+      <div class="overlay text-center">
+        <h2>عنوان السلايد الأول</h2>
+        <p>وصف بسيط هنا</p>
+        <button class="btn btn-primary">تسوق الآن</button>
+      </div>
+    </div>
+    <!-- Slide 2 -->
+    <div class="carousel-item slide2">
+      <div class="overlay text-center">
+        <h2>عنوان السلايد الثاني</h2>
+        <p>نص تاني للسلايد</p>
+        <button class="btn btn-success">اكتشف</button>
+      </div>
+    </div>
+    <!-- Slide 3 -->
+   
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<!-- Categories -->
+<section class="categories py-5">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold">تسوق حسب الفئات</h2>
+    <div class="row g-4 justify-content-center">
+
+      <!-- منتجات استهلاكية -->
+      <div class="col-12 col-md-6">
+        <div class="category-card">
+          <img src="image/asthlak (1).jpeg" alt="منتجات استهلاكية">
+          <div class="overlay d-flex flex-column justify-content-center align-items-center text-center">
+            <h3 class="mb-2">منتجات استهلاكية</h3>
+            <p>اكتشف تشكيلتنا من المنتجات الاستهلاكية</p>
+            <a href="pages/Consumer products.html" class="btn btn-light">تسوق الآن</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- منتجات غذائية -->
+      <div class="col-12 col-md-6">
+        <div class="category-card">
+          <img src="image/asthlak (2).jpeg" alt="منتجات غذائية">
+          <div class="overlay d-flex flex-column justify-content-center align-items-center text-center">
+            <h3 class="mb-2">منتجات غذائية</h3>
+            <p>تسوق أحدث المنتجات الغذائية</p>
+            <a href="pages/Food products.html" class="btn btn-light">تسوق الآن</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Best Sellers -->
+<section class="best-sellers py-5">
+  <div class="container">
+    <h2 class="section-title text-center mb-4 fw-bold">الأكثر مبيعًا</h2>
+    <div class="row g-4">
+
+      <!-- منتج 1 - خصم -->
+      <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100 shadow-sm">
+          <div class="position-relative">
+            <span class="badge badge-sale position-absolute m-2">خصم</span>
+            <img src="image/Slide3.jpeg" class="card-img-top" alt="موز عضوي">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">موز عضوي</h3>
+            <p class="card-text">فاكهة طازجة</p>
+            <p class="rating text-warning mb-1">
+              <i class="fa fa-star"></i> 4.8 <small class="text-muted">(124)</small>
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="price">
+                <span class="text-danger fw-bold">٢.٩٩$</span>
+                <del class="text-muted ms-1">٣.٤٩$</del>
+              </div>
+              <button class="btn btn-success btn-sm rounded-circle">
+                <i class="fa fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- منتج 2 - عضوي -->
+      <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100 shadow-sm">
+          <div class="position-relative">
+            <span class="badge badge-organic position-absolute m-2">عضوي</span>
+            <img src="image/Slide3.jpeg" class="card-img-top" alt="تفاح عضوي">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">تفاح عضوي</h3>
+            <p class="card-text">فاكهة طبيعية 100%</p>
+            <p class="rating text-warning mb-1">
+              <i class="fa fa-star"></i> 4.6 <small class="text-muted">(89)</small>
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="price">
+                <span class="text-danger fw-bold">٤.٥٠$</span>
+                <del class="text-muted ms-1">٥.٠٠$</del>
+              </div>
+              <button class="btn btn-success btn-sm rounded-circle">
+                <i class="fa fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- منتج 3 - وصل حديثاً -->
+      <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100 shadow-sm">
+          <div class="position-relative">
+            <span class="badge badge-new position-absolute m-2">وصل حديثًا</span>
+            <img src="image/Slide3.jpeg" class="card-img-top" alt="برتقال طازج">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">برتقال طازج</h3>
+            <p class="card-text">موسم جديد</p>
+            <p class="rating text-warning mb-1">
+              <i class="fa fa-star"></i> 4.9 <small class="text-muted">(54)</small>
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="price">
+                <span class="text-danger fw-bold">٣.٢٠$</span>
+                <del class="text-muted ms-1">٣.٧٠$</del>
+              </div>
+              <button class="btn btn-success btn-sm rounded-circle">
+                <i class="fa fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- منتج 4 - مميز -->
+      <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100 shadow-sm">
+          <div class="position-relative">
+            <span class="badge badge-featured position-absolute m-2">مميز</span>
+            <img src="image/Slide3.jpeg" class="card-img-top" alt="عنب">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">عنب مميز</h3>
+            <p class="card-text">جودة عالية</p>
+            <p class="rating text-warning mb-1">
+              <i class="fa fa-star"></i> 4.7 <small class="text-muted">(102)</small>
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="price">
+                <span class="text-danger fw-bold">٥.٠٠$</span>
+                <del class="text-muted ms-1">٥.٥٠$</del>
+              </div>
+              <button class="btn btn-success btn-sm rounded-circle">
+                <i class="fa fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-4">
+      <button class="btn btn-outline-success px-4">تسوق المزيد</button>
+    </div>
+  </div>
+</section>
+
+
+<!-- Divider -->
+<section class="divider-section py-5">
+  <div class="container text-center">
+    <img src="image/DIVIDE.jpeg" alt="Divider" class="divider-img">
+  </div>
+</section>
+
+<!-- New Products -->
+<section class="best-sellers py-5">
+  <div class="container">
+    <h2 class="section-title text-center mb-4 fw-bold">الأكثر مبيعًا</h2>
+    <div class="row g-4">
+
+      <!-- منتج 1 - خصم -->
+      <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100 shadow-sm">
+          <div class="position-relative">
+            <span class="badge badge-sale position-absolute m-2">خصم</span>
+            <img src="image/Slide3.jpeg" class="card-img-top" alt="موز عضوي">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">موز عضوي</h3>
+            <p class="card-text">فاكهة طازجة</p>
+            <p class="rating text-warning mb-1">
+              <i class="fa fa-star"></i> 4.8 <small class="text-muted">(124)</small>
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="price">
+                <span class="text-danger fw-bold">٢.٩٩$</span>
+                <del class="text-muted ms-1">٣.٤٩$</del>
+              </div>
+              <button class="btn btn-success btn-sm rounded-circle">
+                <i class="fa fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- منتج 2 - عضوي -->
+      <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100 shadow-sm">
+          <div class="position-relative">
+            <span class="badge badge-organic position-absolute m-2">عضوي</span>
+            <img src="image/Slide3.jpeg" class="card-img-top" alt="تفاح عضوي">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">تفاح عضوي</h3>
+            <p class="card-text">فاكهة طبيعية 100%</p>
+            <p class="rating text-warning mb-1">
+              <i class="fa fa-star"></i> 4.6 <small class="text-muted">(89)</small>
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="price">
+                <span class="text-danger fw-bold">٤.٥٠$</span>
+                <del class="text-muted ms-1">٥.٠٠$</del>
+              </div>
+              <button class="btn btn-success btn-sm rounded-circle">
+                <i class="fa fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- منتج 3 - وصل حديثاً -->
+      <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100 shadow-sm">
+          <div class="position-relative">
+            <span class="badge badge-new position-absolute m-2">وصل حديثًا</span>
+            <img src="image/Slide3.jpeg" class="card-img-top" alt="برتقال طازج">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">برتقال طازج</h3>
+            <p class="card-text">موسم جديد</p>
+            <p class="rating text-warning mb-1">
+              <i class="fa fa-star"></i> 4.9 <small class="text-muted">(54)</small>
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="price">
+                <span class="text-danger fw-bold">٣.٢٠$</span>
+                <del class="text-muted ms-1">٣.٧٠$</del>
+              </div>
+              <button class="btn btn-success btn-sm rounded-circle">
+                <i class="fa fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- منتج 4 - مميز -->
+      <div class="col-6 col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100 shadow-sm">
+          <div class="position-relative">
+            <span class="badge badge-featured position-absolute m-2">مميز</span>
+            <img src="image/Slide3.jpeg" class="card-img-top" alt="عنب">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">عنب مميز</h3>
+            <p class="card-text">جودة عالية</p>
+            <p class="rating text-warning mb-1">
+              <i class="fa fa-star"></i> 4.7 <small class="text-muted">(102)</small>
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="price">
+                <span class="text-danger fw-bold">٥.٠٠$</span>
+                <del class="text-muted ms-1">٥.٥٠$</del>
+              </div>
+              <button class="btn btn-success btn-sm rounded-circle">
+                <i class="fa fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-4">
+      <button class="btn btn-outline-success px-4">تسوق المزيد</button>
+    </div>
+  </div>
+</section>
+
+<!-- Offers -->
+<section class="special-offers py-5" dir="rtl">
+  <div class="container">
+    <div class="row g-4 justify-content-center">
+
+      <!-- العرض 1 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="offer-card">
+          <div class="offer-header gradient-red text-white text-end p-3">
+            <i class="fas fa-percent fa-lg"></i>
+            <span class="badge-offer">لفترة محدودة</span>
+            <h5 class="fw-bold mt-2">خصم 20% على أول طلب</h5>
+            <p class="mb-0">العملاء الجدد يحصلون على خصم 20% على الطلبات فوق 50 </p>
+          </div>
+          <div class="offer-footer d-flex justify-content-between align-items-center p-3">
+            <div class="text-end">
+              <small class="text-muted">استخدم الكود:</small>
+              <div class="offer-code">WELCOME20</div>
+            </div>
+            <button class="btn btn-dark btn-sm">نسخ الكود</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- العرض 2 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="offer-card">
+          <div class="offer-header gradient-blue text-white text-end p-3">
+            <i class="fas fa-truck fa-lg"></i>
+            <span class="badge-offer">لفترة محدودة</span>
+            <h5 class="fw-bold mt-2">توصيل مجاني</h5>
+            <p class="mb-0">توصيل مجاني في نفس اليوم على الطلبات فوق 75 دولار</p>
+          </div>
+          <div class="offer-footer d-flex justify-content-between align-items-center p-3">
+            <div class="text-end">
+              <small class="text-muted">استخدم الكود:</small>
+              <div class="offer-code">FREEDEL</div>
+            </div>
+            <button class="btn btn-dark btn-sm">نسخ الكود</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- العرض 3 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="offer-card">
+          <div class="offer-header gradient-green text-white text-end p-3">
+            <i class="fas fa-clock fa-lg"></i>
+            <span class="badge-offer">لفترة محدودة</span>
+            <h5 class="fw-bold mt-2">توصيل سريع</h5>
+            <p class="mb-0">استلم منتجاتك خلال أقل من 30 دقيقة</p>
+          </div>
+          <div class="offer-footer d-flex justify-content-between align-items-center p-3">
+            <div class="text-end">
+              <small class="text-muted">استخدم الكود:</small>
+              <div class="offer-code">EXPRESS30</div>
+            </div>
+            <button class="btn btn-dark btn-sm">نسخ الكود</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- Newsletter Section -->
+<section class="newsletter py-5 bg-light" >
+  <div class="container text-center">
+    <h3 class="fw-bold mb-3">اشترك في النشرة البريدية</h3>
+    <p class="mb-4">سجل بريدك الإلكتروني للحصول على أحدث العروض والتخفيضات</p>
+    
+    <form class="d-flex justify-content-center flex-wrap gap-2">
+      <input type="email" class="form-control w-50 rounded-pill border-0 shadow-sm" placeholder="أدخل بريدك الإلكتروني">
+      <button class="btn btn-success px-4 rounded-pill shadow-sm subscribe-btn">
+        اشترك
+      </button>
+    </form>
+  </div>
+</section>
+
+
+
+
+<!-- Footer -->
+<footer class="footer py-5 bg-light">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4 col-sm-12">
+        <img src="image/Logo-removebg-preview.png" alt="MyBrand" class="footer-logo mb-3">
+        <p class="text-muted footer-text">أفضل المنتجات بأفضل الأسعار مع خدمة توصيل سريعة ودعم فني على مدار اليوم.</p>
+        <div class="d-flex gap-3 mt-3">
+          <a href="#" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-icon twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-icon instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <h3 class="fw-bold mb-4">صفحات سريعة</h3>
+        <ul class="list-unstyled footer-list">
+          <li><a href="#" class="footer-link">الرئيسية</a></li>
+          <li><a href="#" class="footer-link">من نحن</a></li>
+          <li><a href="#" class="footer-link">المتجر</a></li>
+          <li><a href="#" class="footer-link">الأسئلة الشائعة</a></li>
+          <li><a href="#" class="footer-link">تواصل معنا</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <h3 class="fw-bold mb-4">تواصل معنا</h3>
+        <p class="text-muted"><i class="fas fa-map-marker-alt me-2 text-success"></i> القاهرة، مصر</p>
+        <p class="text-muted"><i class="fas fa-phone me-2 text-success"></i> +20 123 456 789</p>
+        <p class="text-muted"><i class="fas fa-envelope me-2 text-success"></i> support@mybrand.com</p>
+      </div>
+    </div>
+    
+  </div>
+</footer>
+
+
+
+
+<section class="copyright bg-success text-white text-center py-3">
+  <div class="container">
+    <p class="mb-0">Copyright © OSOS @2025</p>
+  </div>
+</section>
+
+
+    </section>
+
+  
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

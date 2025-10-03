@@ -1,0 +1,239 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  direction: rtl;
+  text-align: right;
+  font-family: "Cairo", sans-serif !important;
+  font-weight: 900 !important;
+  font-style: normal !important;
+  font-optical-sizing: auto !important;
+  font-variation-settings: "slnt" 0 !important;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #000;
+}
+
+h1 { font-size: 2.5rem; font-weight: 800; }
+h2 { font-size: 2rem; font-weight: 700; margin-bottom: 20px; line-height: 1.4; }
+h3 { font-size: 1.6rem; font-weight: 600; }
+h4 { font-size: 1.4rem; font-weight: 600; }
+h5 { font-size: 1.2rem; font-weight: 500; }
+h6 { font-size: 1rem; font-weight: 500; }
+
+/* ================== NAVBAR ================== */
+.navbar {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: #198754 !important; /* أخضر بدل الشفاف */
+}
+
+.navbar-brand img {
+  max-height: 50px;
+  width: auto;
+}
+
+
+/* لما يفتح الـ collapse يبقي الخلفية بيضاء */
+.navbar .navbar-collapse.show {
+  background-color: #fff;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.navbar .navbar-collapse.show .nav-link {
+  color: #000;  /* أسود */
+}
+.navbar .nav-link,
+.navbar .navbar-brand {
+  color: white !important;
+}
+.navbar .nav-link:hover {
+  color: #f0c040 !important;
+}
+.navbar .nav-link,
+.navbar .navbar-brand {
+  color: #fff !important; /* الأبيض هيمشي تمام مع الأخضر */
+}
+
+.navbar .nav-link:hover {
+  color: #f0c040 !important; /* اللون الأصفر على الأخضر */
+}
+.icon-links a {
+  font-size: 18px;
+  color: white;
+  transition: 0.3s;
+}
+.icon-links a:hover {
+  color: #f0c040;
+}
+.navbar .collapse.show {
+  background: #fff;      /* خلفية أبيض */
+  border-radius: 8px;
+  padding: 15px;
+}
+.navbar .collapse.show .nav-link {
+  color: #000 !important; /* اللينكات سوداء */
+}
+
+/* زر التوجل */
+.navbar-toggler {
+  border: none;
+  filter: invert(1); /* يخلي الايقونة بيضا فوق الباكجراوند الشفاف */
+}
+/* Search Box */
+.search-box {
+  position: relative;
+}
+.search-box input {
+  padding-right: 35px;
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+}
+.search-box input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+.search-box i {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: white;
+}
+
+
+
+.image-section {
+  margin-top: 100px;              /* تبعد عن الناف بار */
+  height: 350px;                  /* ارتفاع ثابت */
+  background-image: url("../image/food.jpeg");
+  background-size: cover;          /* تغطي بالكامل */
+  background-position: center;     /* مركز الصورة */
+  border-radius: 12px;
+  position: relative;
+}
+.image-section1 
+{
+ margin-top: 100px;              /* تبعد عن الناف بار */
+  height: 350px;                  /* ارتفاع ثابت */
+  background-image: url("../image/cons.jpeg");
+  background-size: cover;          /* تغطي بالكامل */
+  background-position: center;     /* مركز الصورة */
+  border-radius: 12px;
+  position: relative;
+}
+/* لو عايز تضيف طبقة غامقة خفيفة فوق الصورة */
+.image-section .overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.3);   /* طبقة شفافة */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-section h2 {
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+/* العنوان والخط */
+.title-section h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #198754;
+}
+
+.underline {
+  width: 80px;
+  height: 3px;
+  background: #198754;
+  margin: 0 auto;
+  border-radius: 2px;
+}
+.footer {
+  background: #f8f9fa;
+  padding-top: 60px;
+  padding-bottom: 40px;
+   
+    
+}
+
+
+.products-section .card {
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.products-section .card img {
+  width: 100%;
+  height: auto;      /* نخليها تاخد الطول الطبيعي */
+  object-fit: contain; /* تخلي الصورة كاملة جوة الفريم من غير قص */
+  border-radius: 10px;
+}
+
+.products-section .card-title {
+  font-size: 1.2rem;   /* كبرنا العنوان */
+  font-weight: 700;
+  margin-top: 15px;
+  color: #198754;
+}
+
+.footer-logo { width: 150px; height: auto; display: block; }
+.footer-text {
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  color: #6c757d;
+}
+.footer-list li { margin-bottom: 10px; }
+.footer-link {
+  text-decoration: none;
+  color: #6c757d;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+.footer-link:hover { color: #198754; }
+.social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #198754;
+  color: #fff;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+.social-icon:hover { color: #fff; }
+.social-icon.facebook:hover { background: #1877f2; }
+.social-icon.twitter:hover { background: #1da1f2; }
+.social-icon.instagram:hover { background: #e1306c; }
+.location-section iframe {
+  border-radius: 10px;
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+}
+.footer h5 { font-size: 16px; margin-bottom: 20px; }
+.copyright { font-size: 14px; font-weight: 500; }
+/* الصورة */
+
+
+/* Media Query للموبايل */
+@media (max-width: 768px) {
+  .custom-img {
+    max-width: 100%;  /* في الموبايل تبقى واخدة العرض كله */
+  }
+
+  .title-section h2 {
+    font-size: 1.6rem;
+  }
+}
